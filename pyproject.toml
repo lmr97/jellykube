@@ -1,0 +1,18 @@
+[project]
+name = "jellykube"
+version = "0.2.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jellyfin-sdk>=0.3.0",
+    "kr8s>=0.20.15",
+    "kubernetes>=37.0.3",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "tinytag>=2.3.2",
+]
+
+[project.scripts]
+jellykube = "jellykube.__main__:main"
+jk = "jellykube.__main__:main"
